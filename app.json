@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Mumbai Construction Admin",
+    "slug": "mumbai-construction-admin",
+    "version": "1.0.0",
+    "newArchEnabled": false,
+    "android": {
+      "package": "com.mumbaiconstruction.admin",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.POST_NOTIFICATIONS"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.mumbaiconstruction.admin"
+    },
+    "plugins": [
+      "expo-notifications",
+      "expo-secure-store",
+      "expo-document-picker",
+      "expo-image-picker",
+      "./plugins/withJavaActivity"
+    ],
+    "extra": {},
+    "icon": "./logo.png"
+  }
+}
