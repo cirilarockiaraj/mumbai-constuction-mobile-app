@@ -8,7 +8,8 @@
       "package": "com.mumbaiconstruction.admin",
       "permissions": [
         "android.permission.CAMERA",
-        "android.permission.POST_NOTIFICATIONS"
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.RECORD_AUDIO"
       ]
     },
     "ios": {
@@ -21,7 +22,12 @@
       "expo-image-picker",
       "./plugins/withJavaActivity"
     ],
-    "extra": {},
-    "icon": "./logo.png"
+    "extra": {
+      "eas": {
+        "projectId": "7699ed9a-4b21-4817-9990-6cf76fb5e9bf"
+      }
+    },
+    "icon": "./logo.png",
+    "owner": "cirilarockiarajs-team"
   }
 }
